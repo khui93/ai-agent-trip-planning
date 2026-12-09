@@ -1,6 +1,6 @@
 # Planning a 9-day Tokyo family trip with an AI agent
 
-**A no-code cexperiment with Muse AI** | turning saved Instagram travel recommendations into a practical 9-day Tokyo itinerary.
+**A no-code experiment with Muse AI** | turning saved Instagram travel recommendations into a practical 9-day Tokyo itinerary.
 
 [Try my trip-planning prompt](trip-planning-prompt.md) : The reusable prompt I used, edited to remove personal information.
 
@@ -13,14 +13,14 @@
 
 I already had travel ideas saved across Instagram and other Meta apps. My problem was turning those fragmented recommendations into a usable trip plan for a multigenerational group instead of generating another generic Tokyo itinerary.
 
-I experimented with **Muse** as an AI agent to help organize saved recommendations, research logistics and multilingual sources, and develop a family-friendly plan that custom to my needs and interests. 
+I experimented with **Muse** as an AI agent to help organize saved recommendations, research logistics and multilingual sources, and develop a family-friendly plan that customized to my needs and interests. 
 
 **This repository isn't an app and contains no application code. It's the prompt I used (adapted to remove personal information), a sanitized version of the nine-day plan, and my evaluation of what actually worked.**
 
 ## Agent Workflow
 
 1. **Collect:** Ask the agent to review the travel content I deliberately saved, where access is supported and authorized. 
-2. **Curate:** Exclude content that is irrelevant to Tokyo-area; categorize content into tourist spot, hotel and shopping recommendations, evaluate detours and weak-fit suggestions as optional or skip.
+2. **Curate:** Exclude content that is unrelated to Tokyo and its surrounding areas; categorize content into tourist spot, hotel and shopping recommendations, evaluate detours and weak-fit suggestions as optional or skip.
 3. **Constrain:** Plan around the group's mobility, age mix, rest needs, and already-booked logistics.
 4. **Research:** Investigate places, routes, public websites, Japanese-language information and offers across different travel markets.
 5. **Decide:** Review uncertain facts and tradeoffs with human evaluation. The agent can assist with limited low-information reservations, but not purchases or payments.
@@ -41,15 +41,15 @@ That limited what the agent could finish autonomously. I'm happy with that trade
 - Existing Meta-platform saved content reduced manual collection work. Separately, context from **prior conversations** informed personalization; that should not be mistaken for inferred access to every Meta account activity.
 - I chose **limited autonomy**: read-only access to relevant email confirmations when explicitly granted, no email sending, and no sharing of bank or payment details. For reservations, only allowed form-based request, for those requiring more sensitive details or payment, human (me) is involved.
 
-## Evaluation in one paragraph
+## What I learned in this planning
 
-The biggest take away was how much the **starting information** mattered. As a rough check, I counted which suggested sightseeing spots made it into my final itinerary: I kept approximately **80% of Muse's suggestions** when it worked from my saved recommendations and personal context, compared with around **5% from a generic itinerary I requested in regular ChatGPT chat.** Though this wasn't an apples-to-apples model test as the prompts and available context were different.
+The biggest takeaway was how much the **starting information** mattered. As a rough check, I counted which suggested sightseeing spots made it into my final itinerary: I kept approximately **80% of Muse's suggestions** when it worked from my saved recommendations and personal context, compared with around **5% from a generic itinerary I requested in regular ChatGPT chat.** Though this wasn't an apples-to-apples model test as the prompts and available context were different.
 
-I finished planning in roughly **two days, versus the two weeks** I would typically spend on a trip like this (based on memory from panning past trips). 
+I finished planning in roughly **two days, versus the two weeks** I would typically spend on a trip like this (based on how long I've typically spent planning similar trips). 
 
 Comparing booking options in Traditional Chinese and English also helped me save about US$100 in discounts.
 
-And during the trip, I didn't encounter problems with the planned routes or attraction opening hours, which is a positive proof of the agent's research skills.
+And during the trip, I didn't encounter problems with the planned routes or attraction opening hours, which is encouraging real-world feedback on the itinerary's practical accuracy.
 
 **Would I recommend trying Muse for trip planning? Yes—especially if, like me, you have hundreds of saved Instagram travel recommendations that you've never gotten around to organizing.** I wouldn't automatically connect every personal account or delegate payments, though.
 
@@ -57,7 +57,7 @@ Letting an AI agent do the tedious work without giving up the final decisions—
 
 ## Privacy and publication choices
 
-This public version share in this GitHub intentionally removes the exact travel detail, such as hotel, flight numbers, flight times, travel dates and other identifying booking data. The attached private HTML source and its embedded imagery are **not** included. Relative day labels and public attraction names remain to show the actual planning logic.
+For this public version, I removed the exact travel detail, such as hotel, flight numbers, flight times, travel dates and other identifying booking data. The attached private HTML source and its embedded imagery are **not** included. Relative day labels and public attraction names remain to show the actual planning logic.
 
 The text is a documented example, **not a current travel guide**. Prices, schedules, admission rules, transport options, accessibility, and booking policies may change and require official-source verification.
 

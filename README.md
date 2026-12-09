@@ -2,11 +2,12 @@
 
 **A no-code cexperiment with Muse AI** | turning saved Instagram travel recommendations into a practical 9-day Tokyo itinerary.
 
-[Try my trip-planning prompt](prompts/trip-planning-prompt.md) ： A privacy-edited adaptation of my instructions, not a verbatim export of a private chat.
+[Try my trip-planning prompt](trip-planning-prompt.md) : The reusable prompt I used, edited to remove personal information.
 
-[See the 9-day itinerary](outputs/9-day-tokyo-itinerary.md) ： My actual planning output, summarized and sanitized. Public attractions and the nine-day structure remain; personal booking details do not.
+[See my 9-day Tokyo itinerary](9-day-tokyo-itinerary.md) : My actual itinerary, with sensitive booking and personal details removed.
 
-[What I learned/ Eval](evaluation/what-i-learned.md) ： What I observed, where human review mattered, and what I didn't measure.
+[What I learned / Evaluation](what-i-learned.md) : My results, observations, and lessons from the experiment.
+
 
 ## What I wanted to solve
 
@@ -24,7 +25,7 @@ I experimented with **Muse** as an AI agent to help organize saved recommendatio
 4. **Research:** Investigate places, routes, public websites, Japanese-language information and offers across different travel markets.
 5. **Decide:** Review uncertain facts and tradeoffs with human evaluation. The agent can assist with limited low-information reservations, but not purchases or payments.
 
-See the [sanitized nine-day itinerary](outputs/9-day-tokyo-itinerary.md) for how the recommendations were organized, including optional stops and tradeoffs.
+See the [sanitized nine-day itinerary](9-day-tokyo-itinerary.md) for how the recommendations were organized, including optional stops and tradeoffs.
 
 ## How much control did I give the agent?
 I was happy for Muse to do research and help with straightforward bookings, but I didn't want to hand over the whole planning and booking workflow.

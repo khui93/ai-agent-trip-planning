@@ -41,4 +41,4 @@ This is a comparison of **two separate workflows and their inputs**, not a contr
 - **The standard is usefulness, not an impressive-looking output:** A polished nine-day itinerary still requires factual checks and real-world feedback.
 
 ## Public artifact and privacy note
-The [9-day itinerary](../outputs/9-day-tokyo-itinerary.md) is a sanitized representation of my trip plan, not a current travel guide. I excluded private booking details and personal identifiers. Hours, routes, prices, and promotions can change; anyone reusing the prompt should verify them again before traveling.
+The [9-day itinerary](9-day-tokyo-itinerary.md) is a sanitized representation of my trip plan, not a current travel guide. I excluded private booking details and personal identifiers. Hours, routes, prices, and promotions can change; anyone reusing the prompt should verify them again before traveling.

@@ -1,22 +1,20 @@
 # Planning a 9-day Tokyo family trip with an AI agent
 
-**A no-code consumer AI experiment** | Travel planning, personal context, tool orchestration, and bounded autonomy
+**A no-code cexperiment with Muse AI** | turning saved Instagram travel recommendations into a practical 9-day Tokyo itinerary.
+
+[Try my trip-planning prompt](prompts/trip-planning-prompt.md) ： A privacy-edited adaptation of my instructions, not a verbatim export of a private chat.
+
+[See the 9-day itinerary](outputs/9-day-tokyo-itinerary.md) ： My actual planning output, summarized and sanitized. Public attractions and the nine-day structure remain; personal booking details do not.
+
+[What I learned/ Eval](evaluation/what-i-learned.md) ： What I observed, where human review mattered, and what I didn't measure.
 
 ## What I wanted to solve
 
 I already had travel ideas saved across Instagram and other Meta apps. My problem was turning those fragmented recommendations into a usable trip plan for a multigenerational group instead of generating another generic Tokyo itinerary.
 
-I experimented with **Muse** as an AI agent to help organize saved recommendations, research logistics and multilingual sources, and develop a family-friendly plan. This repository documents the instructions, a **privacy-edited version of an actual nine-day planning output**, and what I could and couldn't evaluate.
+I experimented with **Muse** as an AI agent to help organize saved recommendations, research logistics and multilingual sources, and develop a family-friendly plan that custom to my needs and interests. 
 
-**This is a case study using existing AI tool, not an app. There is no application code.**
-
-## Read the artifacts
-
-| Artifact | Purpose |
-| --- | --- |
-| [Reusable trip-planning prompt](prompts/trip-planning-prompt.md) | Adapted from the prompt I used; includes explicit permission and privacy boundaries |
-| [Nine-day Tokyo plan](outputs/9-day-tokyo-itinerary.md) | Sanitized summary of the produced itinerary, including optional stops and tradeoffs |
-| [Evaluation and limitations](evaluation/what-i-learned.md) | Evidence, observed benefits, human review, and what was not measured |
+**This repository isn't an app and contains no application code. It's the prompt I used (adapted to remove personal information), a sanitized version of the nine-day plan, and my evaluation of what actually worked.**
 
 ## Agent Workflow
 
@@ -26,9 +24,18 @@ I experimented with **Muse** as an AI agent to help organize saved recommendatio
 4. **Research:** Investigate places, routes, public websites, Japanese-language information and offers across different travel markets.
 5. **Decide:** Review uncertain facts and tradeoffs with human evaluation. The agent can assist with limited low-information reservations, but not purchases or payments.
 
+See the [sanitized nine-day itinerary](outputs/9-day-tokyo-itinerary.md) for how the recommendations were organized, including optional stops and tradeoffs.
+
+## How much control did I give the agent?
+I was happy for Muse to do research and help with straightforward bookings, but I didn't want to hand over the whole planning and booking workflow.
+
+My boundary was simple: no bank account, credit card, or payment information. I gave Muse read-only email access to find existing flight and hotel confirmations, but not permission to send emails. I was comfortable letting it submit my name and email for straightforward website reservations; if something required payment or more sensitive information, I completed the purchase myself.
+
+That limited what the agent could finish autonomously. I'm happy with that tradeoff. A reservation can still have cancellation or no-show consequences, so I wouldn't treat every no-payment booking as risk-free either.
+
 ## What made this interesting
 
-- Saved content was a better starting point than an AI-generated generic attraction list. (80% vs 5% adopted itinerary)
+- Saved content was a better starting point than an AI-generated generic attraction list. 
 - The agent could coordinate multiple research tasks, including transport and multilingual information research.
 - Existing Meta-platform saved content reduced manual collection work. Separately, context from **prior conversations** informed personalization; that should not be mistaken for inferred access to every Meta account activity.
 - I chose **limited autonomy**: read-only access to relevant email confirmations when explicitly granted, no email sending, and no sharing of bank or payment details. For reservations, only allowed form-based request, for those requiring more sensitive details or payment, human (me) is involved.
@@ -42,6 +49,10 @@ I finished planning in roughly **two days, versus the two weeks** I would typica
 Comparing booking options in Traditional Chinese and English also helped me save about US$100 in discounts.
 
 And during the trip, I didn't encounter problems with the planned routes or attraction opening hours, which is a positive proof of the agent's research skills.
+
+**Would I recommend trying Muse for trip planning? Yes—especially if, like me, you have hundreds of saved Instagram travel recommendations that you've never gotten around to organizing.** I wouldn't automatically connect every personal account or delegate payments, though.
+
+Letting an AI agent do the tedious work without giving up the final decisions—that's what I liked most about this experiment.
 
 ## Privacy and publication choices
 

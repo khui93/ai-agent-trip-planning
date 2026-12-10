@@ -1,6 +1,6 @@
 # Nine-day Tokyo itinerary — privacy-edited planning output
 
-**Source:** My actual nine-day itinerary artifact, summarized for public sharing. This is **not** a fabricated sample and **not** a record of places actually visited. Specific hours, fares, venue policies, and quoted prices in the original output are not reproduced here because they were not independently verified for current use.
+**Source:** This is a privacy-edited version of the 9-day itinerary I created with Muse before my Tokyo trip. It shows what I planned, including the attractions, daily routes, and tradeoffs, not necessarily every place we ended up visiting. I completed the trip afterward and evaluated how useful the planning process was, including whether I encountered problems with routes or opening hours. Those observations are documented separately in [What I learned](what-i-learned.md).
 
 **Travel group:** Multigenerational family with a young child and travelers who need manageable walking and rest.  **Base:** Central Tokyo; hotel withheld.  **Dates, flight details, booking status, and personal names:** Withheld.
 

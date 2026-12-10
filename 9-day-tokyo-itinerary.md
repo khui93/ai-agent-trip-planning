@@ -2,7 +2,11 @@
 
 **Source:** This is a privacy-edited version of the 9-day itinerary I created with Muse before my Tokyo trip. It shows what I planned, including the attractions, daily routes, and tradeoffs, not necessarily every place we ended up visiting. I completed the trip afterward and evaluated how useful the planning process was, including whether I encountered problems with routes or opening hours. Those observations are documented separately in [What I learned](what-i-learned.md).
 
-**Travel group:** Multigenerational family with a young child and travelers who need manageable walking and rest.  **Base:** Central Tokyo; hotel withheld.  **Dates, flight details, booking status, and personal names:** Withheld.
+**Travel group:** Multigenerational family with a young child and travelers who need manageable walking and rest.  
+
+**Base:** Central Tokyo; hotel withheld.  
+
+**Dates, flight details, booking status, and personal names:** Withheld.
 
 ## Planning rules carried into the itinerary
 

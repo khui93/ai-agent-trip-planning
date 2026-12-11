@@ -2,14 +2,15 @@
 
 ## Problem and hypothesis
 
-I evaluated this experiment in two stages: 1, how useful the AI-generated itinerary was during planning, and 2, how well the plan worked when I actually traveled. The itinerary shared in this repository is the pre-trip planning output. My post-trip observations are based on the routes and attractions I actually used, not every suggestion in the original plan.
+I evaluated this experiment for 3 main things: 1, how useful the AI-generated itinerary was during planning, 2, how well the plan worked when I actually traveled, 3, amount of manual work required from user. The itinerary shared in this repository is the pre-trip planning output. My post-trip observations are based on the routes and attractions I actually used and overall accuracy.
 
 ## What I compared
 I tried two approaches to planning the same Tokyo trip. Both received the same basic information: destination, travel dates, where I was staying (for route planning), family circumstances, and travel preferences.
-- **ChatGPT (regular chat)**: I asked ChatGPT to generate a Tokyo itinerary and research the suggested destinations within the same conversation. I didn't provide my saved Instagram Reels or a detailed list of the places I'd already collected.
-- **Muse**: I asked Muse to plan around my saved Instagram travel recommendations, along with the same trip requirements. Muse also had relevant context from our previous conversations and could coordinate additional research tasks.
+- **ChatGPT (regular chat)**: I asked ChatGPT to generate a Tokyo itinerary, then researched suggested destinations and routes through follow-up questions in the same conversation. The research was relatively ad hoc and place-by-place. I'd ask about one destination, review the answer, then move on to another destination or route. I was still responsible for coordinating much of the research. I didn't provide ChatGPT with my saved Instagram Reels or test its equivalent agent capabilities.
 
-The major difference was access to personal context, particularly my saved Instagram recommendations. This is a comparison of **two separate workflows and their inputs**, not a controlled comparison of model quality. I did not test ChatGPT's equivalent agentic features or hold the prompts, tools, and context constant.
+- **Muse (agent)**: I asked Muse to use my saved Instagram Reels and Threads content, filter for relevant Japan/Tokyo recommendations, and then plan the trip around my requirements. After receiving the broader planning instructions, Muse could coordinate research across days, investigating attractions, transportation, routes, websites, translations, and booking options without requiring me to initiate every individual search. It also had relevant context from previous Muse conversations, which helped personalize some recommendations.
+
+The major difference was access to personal context, particularly my saved Instagram recommendations. This is a comparison of **two separate workflows and their inputs**, not a controlled comparison of model quality. I also **did not test ChatGPT's equivalent agentic features** or hold the prompts, tools, and context constant.
 
 ## Evidence from this experiment
 
@@ -21,20 +22,15 @@ The major difference was access to personal context, particularly my saved Insta
 | **Real-world itinerary accuracy** | After the trip, I checked whether I had encountered problems with the routes or opening hours of attractions I actually visited. | **No route or opening-hour problems encountered** during the trip. The planned logistics worked for the activities I used. | This is post-trip feedback. I didn't independently audit every recommendation or visit every suggested attraction. |
 | **Ease of using personal context** | I compared the effort required to bring my saved travel recommendations into the planning workflow. | Muse could work with my saved Instagram content without requiring me to manually export the Reels or configure a separate connector. This removed a major setup step. | This reflects the product access and integrations available natively on Muse in my experiment. Third-party scrapping tools available and I didn't test an equivalent ChatGPT workflow with the same content supplied through other means. |
 
-### What mattered most
+### What didn't work
 
-The biggest takeaway for me wasn't that one AI model was smarter than another. **It was how much the starting context and ease of access to that context affected the usefulness of the output.**
+Before trying Muse, I explored NotebookLM and third-party Instagram scrapers to extract information from my saved Reels.
 
-Both tools had my basic travel requirements. But Muse could work with recommendations I'd already saved through my everyday habits, without asking me to manually collect and reorganize everything first.
+In my tests, NotebookLM didn't work with the Instagram Reels. The scrapers I explored could extract captions or descriptions but not the actual video content I needed and the quality of Cantonese content extraction is average. Regular ChatGPT chat couldn't directly retrieve my saved Reels in the workflow I tried either.
 
-In theory, ChatGPT might have delivered a similar result with the same information. But getting that information into the workflow was exactly the problem I was trying to solve.
+One alternative would have been to build a separate process for extracting videos, transcription, and visual analysis. But that seemed like too much setup effort for what should have been a relatively simple consumer task.
 
-**For this experiment, the advantage wasn't just what the AI could do. It was how little work I had to do before the AI could become useful when the platform has all data in the ecosystem conntected in one place.**
-
-## What worked particularly well
-**Starting with my saved content.** This was the clearest improvement. I already knew what interested me; I needed help finding, organizing, and fitting those ideas into a realistic plan. The rough 80% versus 5% retention comparison reflects that difference in relevance—not necessarily a difference in raw model intelligence.
-
-**Letting the agent coordinate the research.** Muse helped me investigate routes, commute patterns, places to eat near attractions, Japanese-language sites, and booking options. The commute research is sophisticated enough to plan the commute from hotel to spot A-B-C and back to the hotel, instead of simple point-to-point evaluation. I could also spend more time choosing and reviewing rather than switching between tabs. It also remembered that I was pregnant from previous chats, which saved me from re-explaining that constraint. My saved Meta content, prior chat context, and agent tool use were three different contributors to the experience.
+I also didn't test a more equivalent agentic workflow in ChatGPT, so I can't conclude that Muse would outperform it if both had access to the same information and tools.
 
 ## Evaluation gaps I would address next time
 
@@ -42,14 +38,15 @@ In theory, ChatGPT might have delivered a similar result with the same informati
 2. **Time:** Track active minutes spent prompting, reading, checking, revising, booking, and resolving mistakes—not just the calendar days from start to finish.
 3. **Savings:** Keep screenshots of comparable final checkout prices with the same tickets, dates, and conditions, so discounts are independently checkable.
 4. **Actual traveler experience:** After the trip, record which planned stops were visited, skipped, or too tiring. I did not treat the generated plan as proof that the trip itself succeeded.
-5. **Privacy/control:** Keep using read-only email for confirmations, name/email-only reservations when appropriate, and human control over payments. A reservation without payment details may still carry cancellation or no-show obligations.
+5. **A fairer comparison:** : Give both tools the same saved recommendations and compare the output quality separately from the effort required to make that content accessible.
 
 ## Product judgment takeaways
 
-- **The starting data mattered:** Deliberately saved recommendations were more useful than an unsolicited generic attractions list.
-- **Integration is not the same as intelligence:** Existing content access reduced input friction; prior conversation context helped with personalization; tools helped execute research. These are separate mechanisms.
-- **More automation is not always better:** I preferred an agent that could gather and organize information, while reserving purchases and sensitive actions for myself.
-- **The standard is usefulness, not an impressive-looking output:** A polished nine-day itinerary still requires factual checks and real-world feedback.
+The most interesting result was how much the usefulness of the workflow changed when the agent could work with information I'd already accumulated and coordinated research across multiple tools and use cases. With regular ChatGPT chat, I spent more time directing research place by place. With Muse, I spent more time reviewing suggestions, evaluating tradeoffs, and making decisions.
+
+After all, a capability can be technically available, but if getting the right information into the workflow requires substantial user setup, they may never get to experience its value.
+
+Evaluating AI goes beyond whether it produces a good answer. The more important question is whether it reduces the actual manual work required to reach a decision that user would trust.
 
 ## Public artifact and privacy note
 The [9-day itinerary](9-day-tokyo-itinerary.md) is a sanitized representation of my trip plan, not a current travel guide. I excluded private booking details and personal identifiers. Hours, routes, prices, and promotions can change; anyone reusing the prompt should verify them again before traveling.

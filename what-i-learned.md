@@ -5,11 +5,11 @@
 I evaluated this experiment in two stages: 1, how useful the AI-generated itinerary was during planning, and 2, how well the plan worked when I actually traveled. The itinerary shared in this repository is the pre-trip planning output. My post-trip observations are based on the routes and attractions I actually used, not every suggestion in the original plan.
 
 ## What I compared
-I tried two different planning approaches:
-- **ChatGPT (regular chat)**: I asked for a generic Tokyo itinerary, with basic personal preference, without supplying my saved Instagram recommendations or the detailed personalized context. In the same chat asked ChatGPT to research and review each destination. Context from a single thread only.  
-- **Muse**: I asked it to plan around my saved travel content, context from our previous conversations, and family constraints, while using tools to investigate routes, websites, and booking options.
+I tried two approaches to planning the same Tokyo trip. Both received the same basic information: destination, travel dates, where I was staying (for route planning), family circumstances, and travel preferences.
+- **ChatGPT (regular chat)**: I asked ChatGPT to generate a Tokyo itinerary and research the suggested destinations within the same conversation. I didn't provide my saved Instagram Reels or a detailed list of the places I'd already collected.
+- **Muse**: I asked Muse to plan around my saved Instagram travel recommendations, along with the same trip requirements. Muse also had relevant context from our previous conversations and could coordinate additional research tasks.
 
-This is a comparison of **two separate workflows and their inputs**, not a controlled comparison of model quality. I did not test ChatGPT's equivalent agentic features or hold the prompts, tools, and context constant.
+The major difference was access to personal context, particularly my saved Instagram recommendations. This is a comparison of **two separate workflows and their inputs**, not a controlled comparison of model quality. I did not test ChatGPT's equivalent agentic features or hold the prompts, tools, and context constant.
 
 ## Evidence from this experiment
 

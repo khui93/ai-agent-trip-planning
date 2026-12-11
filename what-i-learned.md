@@ -2,7 +2,7 @@
 
 ## Problem and hypothesis
 
-I evaluated this experiment for 3 main things: 1, how useful the AI-generated itinerary was during planning, 2, how well the plan worked when I actually traveled, 3, amount of manual work required from user. The itinerary shared in this repository is the pre-trip planning output. My post-trip observations are based on the routes and attractions I actually used and overall accuracy.
+I evaluated this experiment for 3 main things: 1, the usefulness of the AI-generated itinerary during planning, 2, how well the plan worked during the trip and 3, how much manual work the process required. The itinerary shared in this repository is the pre-trip planning output. My post-trip observations are based on the routes and attractions I actually used, rather than a complete accuracy audit of the original plan.
 
 ## What I compared
 I tried two approaches to planning the same Tokyo trip. Both received the same basic information: destination, travel dates, where I was staying (for route planning), family circumstances, and travel preferences.
@@ -20,13 +20,13 @@ The major difference was access to personal context, particularly my saved Insta
 | **Planning time** | I compared the total calendar time spent planning this trip with my experience planning similar trips in the past. | **~2 days vs. my usual ~2 weeks.** Muse helped reduce the manual work of collecting recommendations, checking routes, and coordinating research. | Anecdotal comparison, not a controlled time study. I didn't track active working hours, and trip complexity can vary. |
 | **Booking savings** | I compared booking options across English- and Chinese-language platforms and applied available promotions. | **Saved approximately US$100** by booking through Chinese-language options instead of the English-language alternatives I had considered. | Actual savings from this trip, but not a systematic comparison of all booking platforms. Promotions, eligibility, and prices change. |
 | **Real-world itinerary accuracy** | After the trip, I checked whether I had encountered problems with the routes or opening hours of attractions I actually visited. | **No route or opening-hour problems encountered** during the trip. The planned logistics worked for the activities I used. | This is post-trip feedback. I didn't independently audit every recommendation or visit every suggested attraction. |
-| **Ease of using personal context** | I compared the effort required to bring my saved travel recommendations into the planning workflow. | Muse could work with my saved Instagram content without requiring me to manually export the Reels or configure a separate connector. This removed a major setup step. | This reflects the product access and integrations available natively on Muse in my experiment. Third-party scrapping tools available and I didn't test an equivalent ChatGPT workflow with the same content supplied through other means. |
+| **Ease of using personal context** | I compared the effort required to bring my saved travel recommendations into the planning workflow. | Muse could work with my saved Instagram content without requiring me to manually export the Reels or configure a separate connector. This removed a major setup step. | This reflects the product access and integrations available natively on Muse in my experiment. Third-party scraping tools were available and I didn't test an equivalent ChatGPT workflow with the same content supplied through other means. |
 
 ### What didn't work
 
 Before trying Muse, I explored NotebookLM and third-party Instagram scrapers to extract information from my saved Reels.
 
-In my tests, NotebookLM didn't work with the Instagram Reels. The scrapers I explored could extract captions or descriptions but not the actual video content I needed and the quality of Cantonese content extraction is average. Regular ChatGPT chat couldn't directly retrieve my saved Reels in the workflow I tried either.
+In my tests, NotebookLM didn't work with the Instagram Reels. The scrapers I explored could extract captions or descriptions but not the actual video content I needed and the Cantonese extraction results I observed were also inconsistent. Regular ChatGPT chat couldn't directly retrieve my saved Reels in the workflow I tried either.
 
 One alternative would have been to build a separate process for extracting videos, transcription, and visual analysis. But that seemed like too much setup effort for what should have been a relatively simple consumer task.
 
@@ -34,19 +34,19 @@ I also didn't test a more equivalent agentic workflow in ChatGPT, so I can't con
 
 ## Evaluation gaps I would address next time
 
-1. **Recommendation adoption:** Save the complete original suggestion lists, record the number of unique suggested places in each, and mark each as kept, rejected, or visited. Compare similar recommendation sets and distinguish kept in the plan from actually visited.
+1. **Recommendation adoption:** The approximate percentage of unique tourist spots suggested by each tool that I kept in my final itinerary. This measures whether a recommendation made it into my plan—not whether I visited it during the trip. I estimated the percentages retrospectively rather than recording exact counts at the time.
 2. **Time:** Track active minutes spent prompting, reading, checking, revising, booking, and resolving mistakes—not just the calendar days from start to finish.
 3. **Savings:** Keep screenshots of comparable final checkout prices with the same tickets, dates, and conditions, so discounts are independently checkable.
 4. **Actual traveler experience:** After the trip, record which planned stops were visited, skipped, or too tiring. I did not treat the generated plan as proof that the trip itself succeeded.
-5. **A fairer comparison:** : Give both tools the same saved recommendations and compare the output quality separately from the effort required to make that content accessible.
+5. **A fairer comparison:** Give both tools the same saved recommendations and compare the output quality separately from the effort required to make that content accessible.
 
 ## Product judgment takeaways
 
-The most interesting result was how much the usefulness of the workflow changed when the agent could work with information I'd already accumulated and coordinated research across multiple tools and use cases. With regular ChatGPT chat, I spent more time directing research place by place. With Muse, I spent more time reviewing suggestions, evaluating tradeoffs, and making decisions.
+The most interesting result was how much the usefulness of the workflow changed when the agent could work with information I'd already accumulated and coordinate research across multiple tools and use cases. With regular ChatGPT chat, I spent more time directing research place by place. With Muse, I spent more time reviewing suggestions, evaluating tradeoffs, and making decisions.
 
-After all, a capability can be technically available, but if getting the right information into the workflow requires substantial user setup, they may never get to experience its value.
+After all, a capability can be technically available, but if getting the right information into the workflow requires substantial user setup, users may never get to experience its value.
 
-Evaluating AI goes beyond whether it produces a good answer. The more important question is whether it reduces the actual manual work required to reach a decision that user would trust.
+Evaluating AI goes beyond whether it produces a good answer. The more important question is whether it reduces the actual manual work required to reach a decision the user can trust.
 
 ## Public artifact and privacy note
 The [9-day itinerary](9-day-tokyo-itinerary.md) is a sanitized representation of my trip plan, not a current travel guide. I excluded private booking details and personal identifiers. Hours, routes, prices, and promotions can change; anyone reusing the prompt should verify them again before traveling.

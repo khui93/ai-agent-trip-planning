@@ -23,7 +23,7 @@ So I decided to try Muse.
 
 **This repository documents my workflow, the reusable prompt, a privacy-edited version of my actual nine-day itinerary, and what I learned after the trip.** This isn't an app, and there's no application code.
 
-## Agent Workflow I used
+## The workflow I used
 
 I didn't organize hundreds of saved posts into new folders or prepare a separate document explaining my interests. I simply asked Muse to go through the saved Instagram Reels and Threads content it could access and extract recommendations relevant to Japan, particularly Tokyo.
 
@@ -35,7 +35,7 @@ From there, my workflow was:
 4. **Authorize access to existing bookings:** Allow read-only access to my email for flight and hotel confirmations, without permission to send emails.
 5. **Research feasibility:** Check opening hours, ticket requirements, family suitability, crowding, and other hard constraints.
 6. **Plan routes and transportation:** Group attractions geographically, research each day's route from the hotel through multiple stops and back, and compare trains, taxis, and other practical options.
-7. **Decide:** Review uncertain facts and tradeoffs with human evaluation, decide which recommendations to keep or book. The the agent can assist with limited low-information reservations, but not purchases or payments.
+7. **Decide:** Review uncertain information, evaluate tradeoffs, and decide what to keep or book. The agent could assist with simple reservations requiring only my name and email, but I handled payments and more sensitive actions myself.
 
 ### What Muse extracted from my saved content
 
@@ -63,11 +63,11 @@ My boundary was simple: no bank account, credit card, or payment information. I 
 
 That limited what the agent could finish autonomously. I'm happy with that tradeoff. A reservation can still have cancellation or no-show consequences, so I wouldn't treat every no-payment booking as risk-free either.
 
-## What I learned in this planning
+## What I learned from the experiment
 
-The biggest takeaway was how much the **starting information** mattered. As a rough check, I counted which suggested sightseeing spots made it into my final itinerary: I kept approximately **80% of Muse's suggestions** when it worked from my saved recommendations and personal context, compared with around **5% from a generic itinerary I requested in regular ChatGPT chat.** Though this wasn't an apples-to-apples model test as the prompts and available context were different.
+The biggest takeaway was how much the **starting information** mattered. As a rough check, I counted which suggested sightseeing spots made it into my final itinerary: I kept approximately **80% of Muse's suggestions** when it worked from my saved recommendations and personal context, compared with around **5% from a generic itinerary I requested in regular ChatGPT chat.** Though this wasn't an apples-to-apples comparison because the tools had access to different personal context and workflows..
 
-I finished planning in roughly **two days, versus the two weeks** I would typically spend on a trip like this (based on how long I've typically spent planning similar trips). 
+I finished planning in roughly **two days, versus roughly two weeks** I would typically spend on a trip like this (based on how long I've typically spent planning similar trips). 
 
 Comparing booking options in Traditional Chinese and English also helped me save about US$100 in discounts.
 
@@ -79,7 +79,7 @@ Letting an AI agent do the tedious work without giving up the final decisions—
 
 ## Privacy and publication choices
 
-For this public version, I removed the exact travel detail, such as hotel, flight numbers, flight times, travel dates and other identifying booking data. The attached private HTML source and its embedded imagery are **not** included. Relative day labels and public attraction names remain to show the actual planning logic.
+For this public version, I removed the specific travel details, such as hotel, flight numbers, flight times, travel dates and other identifying booking data. The attached private HTML source and its embedded imagery are **not** included. Relative day labels and public attraction names remain to show the actual planning logic.
 
 The text is a documented example, **not a current travel guide**. Prices, schedules, admission rules, transport options, accessibility, and booking policies may change and require official-source verification.
 

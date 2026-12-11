@@ -2,7 +2,7 @@
 
 ## Problem and hypothesis
 
-The evaluation is not judged by whether Muse produced a nice-looking itinerary. The real question was whether it helped the user turn saved recommendations into a trip they actually wanted to take, with less work and fewer surprises.
+I evaluated this experiment in two stages: 1, how useful the AI-generated itinerary was during planning, and 2, how well the plan worked when I actually traveled. The itinerary shared in this repository is the pre-trip planning output. My post-trip observations are based on the routes and attractions I actually used, not every suggestion in the original plan.
 
 ## What I compared
 I tried two different planning approaches:
@@ -13,12 +13,23 @@ This is a comparison of **two separate workflows and their inputs**, not a contr
 
 ## Evidence from this experiment
 
-| What I looked at | My result | How I would interpret it |
-| --- | --- | --- |
-| **How many suggested sightseeing spots made the final itinerary?** | Roughly **80%** of the Muse suggestions versus **5%** of the generic ChatGPT suggestions. | I estimated this by looking at the share of suggested tourist spots that I kept in the final itinerary. The counts weren't formally logged, and the inputs were different. This mainly tells me that starting from my own saved interests was much more relevant than a generic list. |
-| **Planning time** | I finished the planning in about **2 days**, compared with the **2 weeks** I would typically spend planning a similar trip. | The two-week figure is based on my previous experience, not a stopwatch or a controlled baseline. I also didn't separately track active work time versus time waiting for research or decisions. |
-| **Booking discounts** | I saved approximately **US$100** by finding and using offers through Chinese-language booking options rather than the English-language options I had considered. | This is my approximate booking saving for this trip, not proof that Chinese-language sites are always cheaper. Prices, eligibility, timing, and promotions can vary. |
-| **Routes and opening hours during the trip** | I encountered **no problems** with the planned routes or attraction opening hours during the trip. | **No route or opening hour problems were encountered on the trip**, but I didn't audit every planned stop or record a complete denominator. It is not a validated 100% accuracy rate for every AI claim. |
+| What I evaluated | How I measured it | What happened | Limitations / What it doesn't prove |
+|---|---|---|---|
+| **Recommendation adoption** | I roughly calculated the percentage of suggested tourist spots from each approach that I actually adopted into my final itinerary. | **~80% of Muse's suggestions vs. ~5% of ChatGPT's suggestions** made it into my final plan. Starting with places I'd already expressed interest in was much more useful than a generic attraction list. | These are approximate, retrospective figures, not formally logged counts. ChatGPT might have produced similarly relevant recommendations with access to the same saved Instagram content. |
+| **Planning time** | I compared the total calendar time spent planning this trip with my experience planning similar trips in the past. | **~2 days vs. my usual ~2 weeks.** Muse helped reduce the manual work of collecting recommendations, checking routes, and coordinating research. | Anecdotal comparison, not a controlled time study. I didn't track active working hours, and trip complexity can vary. |
+| **Booking savings** | I compared booking options across English- and Chinese-language platforms and applied available promotions. | **Saved approximately US$100** by booking through Chinese-language options instead of the English-language alternatives I had considered. | Actual savings from this trip, but not a systematic comparison of all booking platforms. Promotions, eligibility, and prices change. |
+| **Real-world itinerary accuracy** | After the trip, I checked whether I had encountered problems with the routes or opening hours of attractions I actually visited. | **No route or opening-hour problems encountered** during the trip. The planned logistics worked for the activities I used. | This is post-trip feedback. I didn't independently audit every recommendation or visit every suggested attraction. |
+| **Ease of using personal context** | I compared the effort required to bring my saved travel recommendations into the planning workflow. | Muse could work with my saved Instagram content without requiring me to manually export the Reels or configure a separate connector. This removed a major setup step. | This reflects the product access and integrations available natively on Muse in my experiment. Third-party scrapping tools available and I didn't test an equivalent ChatGPT workflow with the same content supplied through other means. |
+
+### What mattered most
+
+The biggest takeaway for me wasn't that one AI model was smarter than another. **It was how much the starting context and ease of access to that context affected the usefulness of the output.**
+
+Both tools had my basic travel requirements. But Muse could work with recommendations I'd already saved through my everyday habits, without asking me to manually collect and reorganize everything first.
+
+In theory, ChatGPT might have delivered a similar result with the same information. But getting that information into the workflow was exactly the problem I was trying to solve.
+
+**For this experiment, the advantage wasn't just what the AI could do. It was how little work I had to do before the AI could become useful when the platform has all data in the ecosystem conntected in one place.**
 
 ## What worked particularly well
 **Starting with my saved content.** This was the clearest improvement. I already knew what interested me; I needed help finding, organizing, and fitting those ideas into a realistic plan. The rough 80% versus 5% retention comparison reflects that difference in relevance—not necessarily a difference in raw model intelligence.

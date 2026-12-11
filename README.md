@@ -20,6 +20,13 @@ I experimented with **Muse** as an AI agent to help organize saved recommendatio
 ## Agent Workflow
 
 1. **Collect:** Ask the agent to review the travel content I deliberately saved, where access is supported and authorized. 
+
+### What Muse extracted from my saved content
+
+![Muse organizing my saved Tokyo travel recommendations](muse-saved-recommendations.jpeg)
+
+*Example from my experiment: Muse helped organize my saved Instagram travel recommendations into places relevant to Tokyo.*
+
 2. **Curate:** Exclude content that is unrelated to Tokyo and its surrounding areas; categorize content into tourist spot, hotel and shopping recommendations, evaluate detours and weak-fit suggestions as optional or skip.
 3. **Constrain:** Plan around the group's mobility, age mix, rest needs, and already-booked logistics.
 4. **Research:** Investigate places, routes, public websites, Japanese-language information and offers across different travel markets.

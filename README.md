@@ -11,19 +11,31 @@
 
 ## What I wanted to solve
 
-I already had travel ideas saved across Instagram and other Meta apps. My problem was turning those fragmented recommendations into a usable trip plan for a multigenerational group instead of generating another generic Tokyo itinerary.
+I had saved countless Instagram Reels and Threads posts about restaurants, attractions, and shopping in Japan. Saving them was easy. Going back through everything and turning those scattered recommendations into a real itinerary? Not so much.
 
-I experimented with **Muse** as an AI agent to help organize saved recommendations, research logistics and multilingual sources, and develop a family-friendly plan that customized to my needs and interests. 
+I was planning a Tokyo trip with my multigenerational family. I wasn't looking for another generic list of tourist attractions. I wanted to visit places I'd already found interesting, while balancing family comfort, travel time, and everyone's different needs.
 
-**This repository isn't an app and contains no application code. It's the prompt I used (adapted to remove personal information), a sanitized version of the nine-day plan, and my evaluation of what actually worked.**
+I initially explored NotebookLM and third-party Instagram scrapers to organize my saved content. In my tests, NotebookLM didn't work with the Instagram Reels I needed, while the scrapers I tried could retrieve captions or descriptions but not the actual video content I wanted. Regular ChatGPT chat couldn't directly retrieve my saved Reels either.
 
-## Agent Workflow
+Building a separate workflow for video extraction, transcription, and analysis seemed like too much effort for what should be a fairly simple consumer problem.
 
-1. **Collect:** Ask the agent to review the travel content I deliberately saved, where access is supported and authorized. 
-2. **Curate:** Exclude content that is unrelated to Tokyo and its surrounding areas; categorize content into tourist spot, hotel and shopping recommendations, evaluate detours and weak-fit suggestions as optional or skip.
+So I decided to try Muse.
+
+**This repository documents my workflow, the reusable prompt, a privacy-edited version of my actual nine-day itinerary, and what I learned after the trip.** This isn't an app, and there's no application code.
+
+## Agent Workflow I used
+
+I didn't organize hundreds of saved posts into new folders or prepare a separate document explaining my interests. I simply asked Muse to go through the saved Instagram Reels and Threads content it could access and extract recommendations relevant to Japan, particularly Tokyo.
+
+From there, my workflow was:
+
+1. **Extract and filter saved content:** Identify relevant travel recommendations and remove unrelated posts.
+2. **Give the trip-planning prompt:** Share my travel preferences, family circumstances, and instructions to prioritize comfort and practicality over maximizing attractions.
 3. **Constrain:** Plan around the group's mobility, age mix, rest needs, and already-booked logistics.
-4. **Research:** Investigate places, routes, public websites, Japanese-language information and offers across different travel markets.
-5. **Decide:** Review uncertain facts and tradeoffs with human evaluation. The agent can assist with limited low-information reservations, but not purchases or payments.
+4. **Authorize access to existing bookings:** Allow read-only access to my email for flight and hotel confirmations, without permission to send emails.
+5. **Research feasibility:** Check opening hours, ticket requirements, family suitability, crowding, and other hard constraints.
+6. **Plan routes and transportation:** Group attractions geographically, research each day's route from the hotel through multiple stops and back, and compare trains, taxis, and other practical options.
+7. **Decide:** Review uncertain facts and tradeoffs with human evaluation, decide which recommendations to keep or book. The the agent can assist with limited low-information reservations, but not purchases or payments.
 
 ### What Muse extracted from my saved content
 
@@ -32,19 +44,24 @@ I experimented with **Muse** as an AI agent to help organize saved recommendatio
 *Example from my experiment: Muse helped organize my saved Instagram travel recommendations into places relevant to Tokyo.*
 See the [sanitized nine-day itinerary](9-day-tokyo-itinerary.md) for how the recommendations were organized, including optional stops and tradeoffs.
 
+## What felt different from regular ChatGPT chat
+
+I tried both ChatGPT and Muse with the same basic trip information: destination, travel dates, lodging location, family circumstances, and travel preferences.
+
+With regular ChatGPT chat, the research was more ad hoc. I'd ask about a particular attraction, review the answer, then ask about another place or route. I was effectively coordinating the research myself through a series of follow-up questions.
+
+With Muse, I could give the broader planning instructions once and have it coordinate research across multiple days, including routes, opening hours, websites, translations, and alternatives. It felt closer to delegating the research to a travel assistant rather than asking a chatbot individual questions.
+
+The important caveat is that I didn't provide ChatGPT with the same saved content **nor test an equivalent ChatGPT agent workflow.**
+
+So this wasn't a controlled model comparison. It was a comparison of the two workflows I actually used.
+
 ## How much control did I give the agent?
 I was happy for Muse to do research and help with straightforward bookings, but I didn't want to hand over the whole planning and booking workflow.
 
 My boundary was simple: no bank account, credit card, or payment information. I gave Muse read-only email access to find existing flight and hotel confirmations, but not permission to send emails. I was comfortable letting it submit my name and email for straightforward website reservations; if something required payment or more sensitive information, I completed the purchase myself.
 
 That limited what the agent could finish autonomously. I'm happy with that tradeoff. A reservation can still have cancellation or no-show consequences, so I wouldn't treat every no-payment booking as risk-free either.
-
-## What made this interesting
-
-- Saved content was a better starting point than an AI-generated generic attraction list. 
-- The agent could coordinate multiple research tasks, including transport and multilingual information research.
-- Existing Meta-platform saved content reduced manual collection work. Separately, context from **prior conversations** informed personalization; that should not be mistaken for inferred access to every Meta account activity.
-- I chose **limited autonomy**: read-only access to relevant email confirmations when explicitly granted, no email sending, and no sharing of bank or payment details. For reservations, only allowed form-based request, for those requiring more sensitive details or payment, human (me) is involved.
 
 ## What I learned in this planning
 
